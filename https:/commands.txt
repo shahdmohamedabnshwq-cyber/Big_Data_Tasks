@@ -1,0 +1,12 @@
+sudo apt install docker.io
+sudo systemctl enable --now docker
+sudo docker images
+
+mkdir -p ~/Desktop/StudentProject
+cd ~/Desktop/StudentProject
+
+nano student.txt
+nano Dockerfile
+
+sudo docker build -t studentimage .
+sudo docker run --rm studentimage
